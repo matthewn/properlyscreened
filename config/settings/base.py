@@ -52,9 +52,12 @@ INSTALLED_APPS = [
     'compressor',
     'django_extensions',
     'email_obfuscator',
+    'impersonate',
     'typogrify',
-    'wagtailmedia',
+    'wagtail_impersonate',
     'wagtailautocomplete',
+    'wagtailmedia',
+
 
 ]
 
@@ -68,6 +71,7 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
     'extlinks.middleware.RewriteExternalLinksMiddleware',
     'wagtail.contrib.redirects.middleware.RedirectMiddleware',
+    'impersonate.middleware.ImpersonateMiddleware',
 ]
 
 TEMPLATES = [
@@ -220,6 +224,14 @@ WAGTAILDOCS_MAX_UPLOAD_SIZE = 10 * 1024 * 1024  # 10MB
 # extlinks middleware
 EXTLINKS_IGNORE_DOMAINS = ['properlyscreened.com', 'www.properlyscreened.com']
 EXTLINKS_TEMPLATES_WHITELIST = ['properlyscreened']
+
+
+# impersonate
+IMPERSONATE = {
+    "URI_EXCLUSIONS": [],
+    "REDIRECT_FIELD_NAME": "next",
+    "REDIRECT_URL": "/",
+}
 
 
 # Brevo newsletter double opt-in — see properlyscreened/newsletter.py.

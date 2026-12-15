@@ -26,6 +26,7 @@ urlpatterns = [
     path('cms/autocomplete/', include(autocomplete_admin_urls)),
     path('cms/', include(wagtailadmin_urls)),
     path('documents/', include(wagtaildocs_urls)),
+    path('impersonate/', include('impersonate.urls')),
     path('search/', search_views.search, name='search'),
     path('newsletter/check-inbox/', newsletter_views.check_inbox, name='newsletter_check_inbox'),
     path('newsletter/subscribed/', newsletter_views.subscribed, name='newsletter_subscribed'),

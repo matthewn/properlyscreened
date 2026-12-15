@@ -13,6 +13,7 @@ dependencies = [
     "typogrify>=2.1.0",
     "wagtail>=7.4.1",
     "wagtail-autocomplete>=0.12.0",
+    "wagtail-impersonate>=0.1.0",
     "wagtailmedia>=0.17.2",
     "werkzeug>=3.1.8",
 ]

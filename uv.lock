@@ -251,6 +251,12 @@ wheels = [
 ]
 
 [[package]]
+name = "django-impersonate"
+version = "1.9.5"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/8a/d1/df63cf3cb942c49d2b6237ab57ddd1f5b312186678b609149df2a1744009/django_impersonate-1.9.5.tar.gz", hash = "sha256:1a77459b9174bf2cbe054c03088ed78718211ff9e91e172890f7500ab0385128", size = 26694, upload-time = "2025-04-05T15:14:50.492Z" }
+
+[[package]]
 name = "django-modelcluster"
 version = "6.5"
 source = { registry = "https://pypi.org/simple" }
@@ -667,6 +673,7 @@ dependencies = [
     { name = "typogrify" },
     { name = "wagtail" },
     { name = "wagtail-autocomplete" },
+    { name = "wagtail-impersonate" },
     { name = "wagtailmedia" },
     { name = "werkzeug" },
 ]
@@ -689,6 +696,7 @@ requires-dist = [
     { name = "typogrify", specifier = ">=2.1.0" },
     { name = "wagtail", specifier = ">=7.4.1" },
     { name = "wagtail-autocomplete", specifier = ">=0.12.0" },
+    { name = "wagtail-impersonate", specifier = ">=0.1.0" },
     { name = "wagtailmedia", specifier = ">=0.17.2" },
     { name = "werkzeug", specifier = ">=3.1.8" },
 ]
@@ -1051,6 +1059,19 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/10/e8/cc5bc57b4bc12e33e04f5182a0be236ba31524fe7daa1faa76aac7bf32ba/wagtail_autocomplete-1.0.0.tar.gz", hash = "sha256:78733553759b531c4ce9866ecc5231afb5c314cb1dff0bca1a76070a8daaf0ef", size = 599331, upload-time = "2026-10-16T12:43:04.719Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/0b/9b/f801d7741df0f198647c4e15549cf61146f86952a0d4f98dcc09e9c8cb61/wagtail_autocomplete-1.0.0-py3-none-any.whl", hash = "sha256:c5f53341b9850c80d66acf1234b3f118977adad8befed90505f1a6e21a3d3157", size = 99140, upload-time = "2026-10-16T12:43:02.852Z" },
+]
+
+[[package]]
+name = "wagtail-impersonate"
+version = "0.1.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "django-impersonate" },
+    { name = "wagtail" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/a7/ff/2ec8c61a7afc1488c8f58412e874d4bd2d3cc167da58f970d8b840003440/wagtail_impersonate-0.1.0.tar.gz", hash = "sha256:c188aa01c4679f61128c648166c0d13cff868b0a0e9ea4a518da1955bba25e08", size = 3872, upload-time = "2024-09-05T13:34:57.581Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/91/0c/3acddc22a67733b2ec6c8204c2567a43136ade8d119497dcdf9d3ff952f6/wagtail_impersonate-0.1.0-py3-none-any.whl", hash = "sha256:c00bd9953ec0fa544bd98630956e7e7bdfe120c119cbde3d48571ed6dc936e13", size = 5056, upload-time = "2024-09-05T13:34:56.353Z" },
 ]
 
 [[package]]
