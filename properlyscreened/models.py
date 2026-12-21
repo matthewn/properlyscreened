@@ -386,8 +386,8 @@ class ReviewPage(BasePage):
         on_delete=models.PROTECT,
         related_name='reviews',
     )
-    date_screened = models.DateField(
-        default=timezone.localdate,
+    date_screened = models.DateTimeField(
+        default=timezone.now,
     )
     letterboxd_url = models.URLField(
         'Letterboxd URL',

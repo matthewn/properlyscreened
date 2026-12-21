@@ -238,7 +238,7 @@ class Command(BaseCommand):
     def _post_date(entry):
         published = Command._text(entry, f'{ATOM}published')
         dt = datetime.fromisoformat(published.replace('Z', '+00:00'))
-        return timezone.localtime(dt).date()
+        return timezone.localtime(dt)
 
     # -- image --------------------------------------------------------------
 
